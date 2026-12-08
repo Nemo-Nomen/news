@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-07T19:01:59+00:00",
+  "updated": "2026-12-08T18:05:25+00:00",
   "items": [
     {
       "symbol": "OMXS30",
-      "price": 3357.0242,
-      "baseline": 3359.2097,
+      "price": 3353.1628,
+      "baseline": 3357.0242,
       "decimals": 2
     },
     {
       "symbol": "H&M",
-      "price": 179.7,
-      "baseline": 180.2,
+      "price": 176.75,
+      "baseline": 179.7,
       "decimals": 2
     },
     {
       "symbol": "USD/SEK",
-      "price": 10.3212,
-      "baseline": 10.4027,
+      "price": 10.3554,
+      "baseline": 10.3212,
       "decimals": 2
     },
     {
       "symbol": "EUR/SEK",
-      "price": 11.214,
-      "baseline": 11.236,
+      "price": 11.2315,
+      "baseline": 11.214,
       "decimals": 2
     },
     {
       "symbol": "GULD",
-      "price": 3785.6,
-      "baseline": 3783.3,
+      "price": 3795.1,
+      "baseline": 3784.8,
       "decimals": 2
     },
     {
       "symbol": "BTC",
-      "price": 47491,
-      "baseline": 46163.3262,
+      "price": 46992,
+      "baseline": 47361.8374,
       "decimals": 0
     }
   ]
