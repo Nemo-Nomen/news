@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:58:00+00:00",
+  "updated": "2026-12-13T21:18:45+00:00",
   "items": [
     {
       "symbol": "OMXS30",
@@ -14,27 +14,15 @@
       "decimals": 2
     },
     {
-      "symbol": "USD/SEK",
-      "price": 10.4238,
-      "baseline": 10.4238,
-      "decimals": 2
-    },
-    {
-      "symbol": "EUR/SEK",
-      "price": 11.2785,
-      "baseline": 11.2785,
-      "decimals": 2
-    },
-    {
       "symbol": "GULD",
       "price": 3743.7,
-      "baseline": 3745.8,
+      "baseline": 3743.7,
       "decimals": 2
     },
     {
       "symbol": "BTC",
-      "price": 48045,
-      "baseline": 46704.6144,
+      "price": 47931,
+      "baseline": 47845.653,
       "decimals": 0
     }
   ]
