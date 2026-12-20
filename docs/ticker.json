@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:14:46+00:00",
+  "updated": "2026-12-20T11:56:50+00:00",
   "items": [
     {
       "symbol": "OMXS30",
@@ -21,8 +21,8 @@
     },
     {
       "symbol": "BTC",
-      "price": 46712,
-      "baseline": 45711.8101,
+      "price": 46486,
+      "baseline": 47208.3027,
       "decimals": 0
     }
   ]
