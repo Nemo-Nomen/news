@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:40:00+00:00",
+  "updated": "2026-12-31T14:17:10+00:00",
   "items": [
     {
       "symbol": "OMXS30",
@@ -15,14 +15,14 @@
     },
     {
       "symbol": "GULD",
-      "price": 3532.4,
-      "baseline": 3564.2,
+      "price": 3583.6,
+      "baseline": 3533.6,
       "decimals": 2
     },
     {
       "symbol": "BTC",
-      "price": 48277,
-      "baseline": 47889.8397,
+      "price": 50967,
+      "baseline": 48858.8023,
       "decimals": 0
     }
   ]
